@@ -1,3 +1,7 @@
+# 0.13.0.1
+
+- Add transformations and purifications from "Star Detective PreCure!".
+
 # 0.12.2.1
 
 - Add more transformations and purifications from "You and Idol PreCure♪" (Cure Connect and Cure Idol Idol Heart Ribbon Style".

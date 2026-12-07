@@ -311,6 +311,26 @@
             "nameJa": "美翔 舞"
         },
         {
+            "id": "Anna",
+            "nameEn": "Anna Akechi",
+            "nameJa": "明智 あんな"
+        },
+        {
+            "id": "Mikuru",
+            "nameEn": "Mikuru Kobayashi",
+            "nameJa": "小林 みくる"
+        },
+        {
+            "id": "Kurea",
+            "nameEn": "Kurea Howa",
+            "nameJa": "帆羽 くれあ"
+        },
+        {
+            "id": "Luluka",
+            "nameEn": "Luluka Moria",
+            "nameJa": "森亜るるか"
+        },
+        {
             "id": "Hikaru",
             "nameEn": "Hikaru Hoshina",
             "nameJa": "星奈 ひかる"
@@ -2611,6 +2631,293 @@
                 "ひろがる世界にテイクオフ！",
                 "プリキュア！マジェスティック・ハレーション！",
                 "（スミキッタ～）"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureAnswer"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureAnswerTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                }
+            ],
+            "speech": [
+                "アンサーアターック！"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureMystique"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureMystiqueTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                }
+            ],
+            "speech": [
+                "ミスティックリフレクション！"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureEclair"
+            ],
+            "specialItems": [
+                "PreKitMirrorLoupe"
+            ],
+            "speech": [
+                "エクレールイリュージョン！"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureArcana"
+            ],
+            "specialItems": [
+                "ShineArcanaRod"
+            ],
+            "speech": [
+                "アルカナスターシャイン！"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureArcanaShadow"
+            ],
+            "specialItems": [
+                "TearArcanaRod"
+            ],
+            "speech": [
+                "アルカナスターレイン"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureArcana"
+            ],
+            "specialItems": [
+                "ShineArcanaRod",
+                "TearArcanaRod"
+            ],
+            "speech": [
+                "アルカナスターダストレイ！"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureAnswer",
+                "CureMystique"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureAnswerTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureMystiqueTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                }
+            ],
+            "speech": [
+                "これが私たちの！",
+                "アンサーだ！",
+                "キュアット解決！",
+                "（ハン... ニン... ダ...）"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureAnswer"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureAnswerPurification"
+                    ],
+                    "i": "PreKitMirrorLoupe"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "プリキットミラールーペ！",
+                "ポチタン！",
+                "（ポッチ～！）",
+                "マコトジュエル！",
+                "キュアアンサーが解決！",
+                "プリキュア！アンサーはなまるソード！",
+                "はーっ！",
+                "キュアット解決！",
+                "（ハン... ニン... ダ...）"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureMystique"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureMystiquePurification"
+                    ],
+                    "i": "PreKitMirrorLoupe"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "プリキットミラールーペ！",
+                "ポチタン！",
+                "（ポッチ～！）",
+                "マコトジュエル！",
+                "キュアミスティックが解決！",
+                "プリキュア！ミスティックストライク！",
+                "はーっ！",
+                "キュアット解決！",
+                "（ハン... ニン... ダ...）"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureEclair"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureEclairPurification"
+                    ],
+                    "i": "PreKitMirrorLoupe"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "プリキットミラールーペ！",
+                "シュシュタン！",
+                "（シュッシュ～！）",
+                "マコトジュエル！",
+                "キュアエクレールが解決！",
+                "優雅に、",
+                "羽ばたき、",
+                "謎を解く。",
+                "これが私のアンサーよ。",
+                "プリキュア！フライング・インフィニティ！",
+                "キュアット解決！",
+                "（ハン... ニン... ダ...）"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureArcana"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureMystiquePurification"
+                    ],
+                    "i": "PreKitMirrorLoupe"
+                }
+            ],
+            "speech": [
+                "マシュタン！",
+                "（マシュ～！）",
+                "マコトジュエル！",
+                "キュアアルカナが解決！",
+                "これが私のアンサー！",
+                "プリキュア！アルカナホワイトリリー！",
+                "キュアット解決！",
+                "（ハン... ニン... ダ...）"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureAnswer",
+                "CureMystique"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureAnswerPurification"
+                    ],
+                    "i": "PreKitMirrorLoupe"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureMystiquePurification"
+                    ],
+                    "i": "PreKitMirrorLoupe"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "プリキットミラールーペ！",
+                "ポチタン！",
+                "（ポッチ～！）",
+                "マコトジュエル！",
+                "見て！",
+                "感じて！",
+                "謎を解く！",
+                "これが！私たちの！アンサーだ！",
+                "プリキュア！フライング・スペクトル！",
+                "キュアット解決！",
+                "（ハン... ニン... ダ...）"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureArcana",
+                "CureAnswer",
+                "CureMystique",
+                "CureEclair"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelPurification"
+                    ],
+                    "i": "ShineArcanaRod"
+                }
+            ],
+            "speech": [
+                "みんな！",
+                "（マコトジュエル！）",
+                "アンサー、",
+                "ミスティック、",
+                "エクレール！",
+                "オープン！",
+                "これが、私たちのアンサー！",
+                "プリキュア！スターディテクティブ！",
+                "キュアット解決！",
+                "（ハン... ニン... ダ...）"
+            ]
+        },
+        {
+            "purifiers": [
+                "CureArcana_StarKiraRingForm",
+                "CureAnswer_StarKiraRingForm",
+                "CureMystique_StarKiraRingForm",
+                "CureEclair_StarKiraRingForm"
+            ],
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelPurification"
+                    ],
+                    "i": "ShineArcanaRod"
+                }
+            ],
+            "speech": [
+                "プリキュア！スターディテクティブ！",
+                "キュアット解決！",
+                "（ハン... ニン... ダ...）"
             ]
         },
         {
@@ -5110,6 +5417,91 @@
             "id": "CrystalCommuneChoppy",
             "nameEn": "Crystal Commune Choppy",
             "nameJa": "クリスタルコミューン（チョッピ）"
+        },
+        {
+            "id": "JewelCureWatch",
+            "nameEn": "Jewel Cure Watch",
+            "nameJa": "ジュエルキュアウォッチ"
+        },
+        {
+            "id": "MakotoJewelCureAnswerTransformation",
+            "nameEn": "Makoto Jewel Cure Answer Transformation",
+            "nameJa": "マコトジュエル（キュアアンサー・変身）"
+        },
+        {
+            "id": "MakotoJewelCureMystiqueTransformation",
+            "nameEn": "Makoto Jewel Cure Mystique Transformation",
+            "nameJa": "マコトジュエル（キュアミスティック・変身）"
+        },
+        {
+            "id": "MakotoJewelCureEclairTransformation",
+            "nameEn": "Makoto Jewel Cure Eclair Transformation",
+            "nameJa": "マコトジュエル（キュアエクレール・変身）"
+        },
+        {
+            "id": "MakotoJewelCureArcanaTransformation",
+            "nameEn": "Makoto Jewel Cure Arcana Transformation",
+            "nameJa": "マコトジュエル（キュアアルカナ・変身）"
+        },
+        {
+            "id": "MakotoJewelCureArcanaShadowTransformation",
+            "nameEn": "Makoto Jewel Cure Arcana Shadow Transformation",
+            "nameJa": "マコトジュエル（キュアアルカナ・シャドウ・変身）"
+        },
+        {
+            "id": "MakotoJewelCureAnswerPurification",
+            "nameEn": "Makoto Jewel Cure Answer Purification",
+            "nameJa": "マコトジュエル（キュアアンサー・浄化）"
+        },
+        {
+            "id": "MakotoJewelCureMystiquePurification",
+            "nameEn": "Makoto Jewel Cure Mystique Purification",
+            "nameJa": "マコトジュエル（キュアミスティック・浄化）"
+        },
+        {
+            "id": "MakotoJewelCureEclairPurification",
+            "nameEn": "Makoto Jewel Cure Eclair Purification",
+            "nameJa": "マコトジュエル（キュアエクレール・浄化）"
+        },
+        {
+            "id": "MakotoJewelCureArcanaPurification",
+            "nameEn": "Makoto Jewel Cure Arcana Purification",
+            "nameJa": "マコトジュエル（キュアアルカナ・浄化）"
+        },
+        {
+            "id": "MakotoJewelPurification",
+            "nameEn": "Makoto Jewel Purification",
+            "nameJa": "マコトジュエル（浄化）"
+        },
+        {
+            "id": "TopOfLilyFragrance",
+            "nameEn": "Top Of Lily Fragrance",
+            "nameJa": "トップオブリリーフレグランス"
+        },
+        {
+            "id": "ShineArcanaRod",
+            "nameEn": "Shine Arcana Rod",
+            "nameJa": "シャインアルカナロッド"
+        },
+        {
+            "id": "TearArcanaRod",
+            "nameEn": "Tear Arcana Rod",
+            "nameJa": "ティアアルカナロッド"
+        },
+        {
+            "id": "PreKitMirrorLoupe",
+            "nameEn": "PreKit Mirror Loupe",
+            "nameJa": "プリキットミラールーペ"
+        },
+        {
+            "id": "StarKiraRingBrooch",
+            "nameEn": "Star KiraRing Brooch",
+            "nameJa": "スターキラリングブローチ"
+        },
+        {
+            "id": "StarKiraRing",
+            "nameEn": "Star KiraRing",
+            "nameJa": "スターキラリング"
         },
         {
             "id": "StarColorPendant",
@@ -9904,6 +10296,308 @@
             "specialItems": [
                 {
                     "a": [
+                        "MakotoJewelCureAnswerTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureMystiqueTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "ジュエルキュアウォッチ！",
+                "プリキュア、ウェイクアップタイム！",
+                "サン！見つける！",
+                "ロク！向き合う！",
+                "キュー！奇跡のふたり！",
+                "クルッと回して、キュートに決めるよ！",
+                "どんな謎でもはなまる解決！ 名探偵キュアアンサー！",
+                "重ねた推理で笑顔でジャンプ！ 名探偵キュアミスティック！",
+                "名探偵プリキュア！",
+                "私の答え、見せてあげる！"
+            ],
+            "transformees": [
+                "CureAnswer",
+                "CureMystique"
+            ],
+            "transformers": [
+                "Anna",
+                "Mikuru"
+            ]
+        },
+        {
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureMystiqueTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureAnswerTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "ジュエルキュアウォッチ！",
+                "プリキュア、ウェイクアップタイム！",
+                "サン！見つける！",
+                "ロク！向き合う！",
+                "キュー！奇跡のふたり！",
+                "クルッと回して、キュートに決めるよ！",
+                "どんな謎でもはなまる解決！ 名探偵キュアアンサー！",
+                "重ねた推理で笑顔でジャンプ！ 名探偵キュアミスティック！",
+                "名探偵プリキュア！",
+                "私の答え、見せてあげます！"
+            ],
+            "transformees": [
+                "CureMystique",
+                "CureAnswer"
+            ],
+            "transformers": [
+                "Mikuru",
+                "Anna"
+            ]
+        },
+        {
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureEclairTransformation"
+                    ],
+                    "i": "TopOfLilyFragrance"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "トップオブリリーフレグランス！",
+                "プリキュア、ウェイクアップタイム！",
+                "フローラルスピン！",
+                "ブルーム！",
+                "解き放て！内なる真実の香り！ 名探偵キュアエクレール！",
+                "私の答え、示しましょう。"
+            ],
+            "transformees": [
+                "CureEclair"
+            ],
+            "transformers": [
+                "Kurea"
+            ]
+        },
+        {
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureArcanaTransformation"
+                    ],
+                    "i": "ShineArcanaRod"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "シャインアルカナロッド！",
+                "プリキュア、ウェイクアップタイム！",
+                "輝きなさい、純白に！",
+                "フラワータップ！",
+                "真実を照らす白き光！ 名探偵キュアアルカナ！",
+                "私の答え、示します"
+            ],
+            "transformees": [
+                "CureArcana"
+            ],
+            "transformers": [
+                "Luluka"
+            ]
+        },
+        {
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureArcanaShadowTransformation"
+                    ],
+                    "i": "TearArcanaRod"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "ティアアルカナロッド！",
+                "シャッフル！",
+                "リバース！",
+                "神秘と秘密で包み込む キュアアルカナ・シャドウ",
+                "さあ、迷宮へ誘いましょう。"
+            ],
+            "transformees": [
+                "CureArcanaShadow"
+            ],
+            "transformers": [
+                "Luluka"
+            ]
+        },
+        {
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureAnswerTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureMystiqueTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureEclairTransformation"
+                    ],
+                    "i": "TopOfLilyFragrance"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureArcanaTransformation"
+                    ],
+                    "i": "ShineArcanaRod"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "ジュエルキュアウォッチ！",
+                "トップオブリリーフレグランス！",
+                "シャインアルカナロッド！",
+                "プリキュア、ウェイクアップタイム！",
+                "サン！見つける！",
+                "フローラルスピン！",
+                "フラワータップ！",
+                "どんな謎でもはなまる解決！ 名探偵キュアアンサー！",
+                "重ねた推理で笑顔でジャンプ！ 名探偵キュアミスティック！",
+                "解き放て！内なる真実の香り！ 名探偵キュアエクレール！",
+                "真実を照らす白き光！ 名探偵キュアアルカナ！",
+                "名探偵プリキュア！",
+                "私の答え、見せてあげる！"
+            ],
+            "transformees": [
+                "CureAnswer",
+                "CureMystique",
+                "CureEclair",
+                "CureArcana"
+            ],
+            "transformers": [
+                "Anna",
+                "Mikuru",
+                "Kurea",
+                "Luluka"
+            ]
+        },
+        {
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelCureArcanaTransformation"
+                    ],
+                    "i": "ShineArcanaRod"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureAnswerTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureMystiqueTransformation"
+                    ],
+                    "i": "JewelCureWatch"
+                },
+                {
+                    "a": [
+                        "MakotoJewelCureEclairTransformation"
+                    ],
+                    "i": "TopOfLilyFragrance"
+                }
+            ],
+            "speech": [
+                "オープン！",
+                "ジュエルキュアウォッチ！",
+                "トップオブリリーフレグランス！",
+                "シャインアルカナロッド！",
+                "プリキュア、ウェイクアップタイム！",
+                "サン！見つける！",
+                "フローラルスピン！",
+                "フラワータップ！",
+                "どんな謎でもはなまる解決！ 名探偵キュアアンサー！",
+                "重ねた推理で笑顔でジャンプ！ 名探偵キュアミスティック！",
+                "解き放て！内なる真実の香り！ 名探偵キュアエクレール！",
+                "真実を照らす白き光！ 名探偵キュアアルカナ！",
+                "名探偵プリキュア！",
+                "私の答え、示します"
+            ],
+            "transformees": [
+                "CureArcana",
+                "CureAnswer",
+                "CureMystique",
+                "CureEclair"
+            ],
+            "transformers": [
+                "Luluka",
+                "Anna",
+                "Mikuru",
+                "Kurea"
+            ]
+        },
+        {
+            "specialItems": [
+                {
+                    "a": [
+                        "MakotoJewelPurification"
+                    ],
+                    "i": "ShineArcanaRod"
+                },
+                {
+                    "a": [
+                        "StarKiraRing"
+                    ],
+                    "i": "StarKiraRingBrooch"
+                }
+            ],
+            "speech": [
+                "みんな！",
+                "（マコトジュエル！）",
+                "アンサー、",
+                "ミスティック、",
+                "エクレール！",
+                "オープン！",
+                "これが、私たちのアンサー！",
+                "答え！",
+                "神秘！",
+                "きらめき！",
+                "秘密！",
+                "スターキラリングフォーム！"
+            ],
+            "transformees": [
+                "CureArcana_StarKiraRingForm",
+                "CureAnswer_StarKiraRingForm",
+                "CureMystique_StarKiraRingForm",
+                "CureEclair_StarKiraRingForm"
+            ],
+            "transformers": [
+                "CureArcana",
+                "CureAnswer",
+                "CureMystique",
+                "CureEclair"
+            ]
+        },
+        {
+            "specialItems": [
+                {
+                    "a": [
                         "StarColorPenCureStar"
                     ],
                     "i": "StarColorPendant"
@@ -11952,6 +12646,30 @@
             "variationJa": "（キュアブルーム・キュアウィンディ）"
         },
         {
+            "nameEn": "Star Detective PreCure",
+            "nameJa": "名探偵プリキュア！",
+            "transformerIds": [
+                "CureAnswer",
+                "CureMystique",
+                "CureEclair",
+                "CureArcana"
+            ],
+            "variationEn": "",
+            "variationJa": ""
+        },
+        {
+            "nameEn": "Star Detective PreCure",
+            "nameJa": "名探偵プリキュア！",
+            "transformerIds": [
+                "CureAnswer_StarKiraRingForm",
+                "CureMystique_StarKiraRingForm",
+                "CureEclair_StarKiraRingForm",
+                "CureArcana_StarKiraRingForm"
+            ],
+            "variationEn": "Star KiraRing Form",
+            "variationJa": "スターキラリングフォーム"
+        },
+        {
             "nameEn": "StarTwinkle☆ PreCure",
             "nameJa": "スター☆トゥインクルプリキュア",
             "transformerIds": [
@@ -13176,6 +13894,78 @@
             "nameJa": "キュアウィンディ",
             "variationEn": "",
             "variationJa": ""
+        },
+        {
+            "id": "CureAnswer",
+            "introducesHerselfAs": "どんな謎でもはなまる解決！ 名探偵キュアアンサー！",
+            "nameEn": "Cure Answer",
+            "nameJa": "キュアアンサー",
+            "variationEn": "",
+            "variationJa": ""
+        },
+        {
+            "id": "CureMystique",
+            "introducesHerselfAs": "重ねた推理で笑顔でジャンプ！ 名探偵キュアミスティック！",
+            "nameEn": "Cure Mystique",
+            "nameJa": "キュアミスティック",
+            "variationEn": "",
+            "variationJa": ""
+        },
+        {
+            "id": "CureEclair",
+            "introducesHerselfAs": "解き放て！内なる真実の香り！ 名探偵キュアエクレール！",
+            "nameEn": "Cure Eclair",
+            "nameJa": "キュアエクレール",
+            "variationEn": "",
+            "variationJa": ""
+        },
+        {
+            "id": "CureArcana",
+            "introducesHerselfAs": "真実を照らす白き光！ 名探偵キュアアルカナ！",
+            "nameEn": "Cure Arcana",
+            "nameJa": "キュアアルカナ",
+            "variationEn": "",
+            "variationJa": ""
+        },
+        {
+            "id": "CureArcanaShadow",
+            "introducesHerselfAs": "神秘と秘密で包み込む キュアアルカナ・シャドウ",
+            "nameEn": "Cure Arcana Shadow",
+            "nameJa": "キュアアルカナ・シャドウ",
+            "variationEn": "",
+            "variationJa": ""
+        },
+        {
+            "id": "CureAnswer_StarKiraRingForm",
+            "introducesHerselfAs": "どんな謎でもはなまる解決！ 名探偵キュアアンサー！",
+            "nameEn": "Cure Answer",
+            "nameJa": "キュアアンサー",
+            "variationEn": "Star KiraRing Form",
+            "variationJa": "スターキラリングフォーム"
+        },
+        {
+            "id": "CureMystique_StarKiraRingForm",
+            "introducesHerselfAs": "重ねた推理で笑顔でジャンプ！ 名探偵キュアミスティック！",
+            "nameEn": "Cure Mystique",
+            "nameJa": "キュアミスティック",
+            "variationEn": "Star KiraRing Form",
+            "variationJa": "スターキラリングフォーム"
+        },
+        {
+            "id": "CureEclair_StarKiraRingForm",
+            "introducesHerselfAs": "解き放て！内なる真実の香り！ 名探偵キュアエクレール！",
+            "nameEn": "Cure Eclair",
+            "nameJa": "キュアエクレール",
+            "variationEn": "Star KiraRing Form",
+            "variationJa": "スターキラリングフォーム"
+        },
+        {
+            "id": "CureArcana_StarKiraRingForm",
+            "introducesHerselfAs": "真実を照らす白き光！ 名探偵キュアアルカナ！",
+            "nameEn": "Cure Arcana",
+            "nameJa": "キュアアルカナ",
+            "variationEn": "Star KiraRing Form",
+            "variationJa": "スターキラリングフォーム"
         },
         {
             "id": "CureStar",
